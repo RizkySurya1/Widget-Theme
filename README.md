@@ -24,7 +24,7 @@
 
 | Tema Terang | Tema Gelap | Tentang Aplikasi |
 |:------------:|:-----------:|:----------------:|
-| ![Light Theme](light_theme.png) | ![Dark Theme](dark_theme.png) | ![Tentang Aplikasi](tentang_aplikasi.png) |
+| ![Light Theme](image/light_theme.png) | ![Dark Theme](image/dark_theme.png) | ![Tentang Aplikasi](image/tentang_aplikasi.png) |
 
 ---
 
